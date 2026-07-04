@@ -1,7 +1,6 @@
 # 《盛世天下：女帝篇》剧情路线模拟器 / SSTX2 RoadToEmpress Story Simulator
 
-![GitHub Stars](https://github-stats.liu-qi.cn/api/badge/Liu-Bot24/SSTX2-RoadToEmpress-StorySimulator/stars.svg) ![GitHub Forks](https://github-stats.liu-qi.cn/api/badge/Liu-Bot24/SSTX2-RoadToEmpress-StorySimulator/forks.svg) ![GitHub Views 14d](https://github-stats.liu-qi.cn/api/badge/Liu-Bot24/SSTX2-RoadToEmpress-StorySimulator/views14d.svg)
-![GitHub Clones 14d](https://github-stats.liu-qi.cn/api/badge/Liu-Bot24/SSTX2-RoadToEmpress-StorySimulator/clones14d.svg) ![GitHub Downloads](https://github-stats.liu-qi.cn/api/badge/Liu-Bot24/SSTX2-RoadToEmpress-StorySimulator/downloads.svg) ![GitHub Release](https://github-stats.liu-qi.cn/api/badge/Liu-Bot24/SSTX2-RoadToEmpress-StorySimulator/release.svg)
+![Stars](https://img.shields.io/github/stars/Liu-Bot24/SSTX2-RoadToEmpress-StorySimulator?label=Stars) ![Forks](https://img.shields.io/github/forks/Liu-Bot24/SSTX2-RoadToEmpress-StorySimulator?label=Forks) ![Views 14d](https://img.shields.io/endpoint?url=https%3A%2F%2Fgithub-stats.liu-qi.cn%2Fapi%2Fbadge-json%2FLiu-Bot24%2FSSTX2-RoadToEmpress-StorySimulator%2Fviews14d.json) ![Clones 14d](https://img.shields.io/endpoint?url=https%3A%2F%2Fgithub-stats.liu-qi.cn%2Fapi%2Fbadge-json%2FLiu-Bot24%2FSSTX2-RoadToEmpress-StorySimulator%2Fclones14d.json) ![Downloads](https://img.shields.io/github/downloads/Liu-Bot24/SSTX2-RoadToEmpress-StorySimulator/total?label=Downloads) ![Release](https://img.shields.io/github/v/release/Liu-Bot24/SSTX2-RoadToEmpress-StorySimulator?label=Release)
 
 ![《盛世天下：女帝篇》剧情路线模拟器](docs/assets/screenshots/hero-story-simulator.jpg)
 
