@@ -1,5 +1,8 @@
 # 《盛世天下：女帝篇》剧情路线模拟器 / SSTX2 RoadToEmpress Story Simulator
 
+![GitHub Stars](https://github-stats.liu-qi.cn/api/badge/Liu-Bot24/SSTX2-RoadToEmpress-StorySimulator/stars.svg) ![GitHub Forks](https://github-stats.liu-qi.cn/api/badge/Liu-Bot24/SSTX2-RoadToEmpress-StorySimulator/forks.svg) ![GitHub Views 14d](https://github-stats.liu-qi.cn/api/badge/Liu-Bot24/SSTX2-RoadToEmpress-StorySimulator/views14d.svg)
+![GitHub Clones 14d](https://github-stats.liu-qi.cn/api/badge/Liu-Bot24/SSTX2-RoadToEmpress-StorySimulator/clones14d.svg) ![GitHub Downloads](https://github-stats.liu-qi.cn/api/badge/Liu-Bot24/SSTX2-RoadToEmpress-StorySimulator/downloads.svg) ![GitHub Release](https://github-stats.liu-qi.cn/api/badge/Liu-Bot24/SSTX2-RoadToEmpress-StorySimulator/release.svg)
+
 ![《盛世天下：女帝篇》剧情路线模拟器](docs/assets/screenshots/hero-story-simulator.jpg)
 
 分支解锁选到头秃？文字攻略只写 ABC？流程视频翻到想吐？这份剧情路线模拟器把选择、分支、数值和剧情上下文整理成一张可以直接查询的路线图。
@@ -187,3 +190,7 @@ C:\Windows\System32\drivers\etc\hosts
 本仓库不提供游戏本体，不提供视频、音频或可替代正版游戏体验的资源，也不用于规避购买、下载或访问正版游戏。仓库中的文字资料、路线数据、摘要和补丁仅用于学习、研究、资料整理、无障碍检索和个人本地化使用。
 
 如果权利方认为本仓库中的任何内容不应公开展示，请通过 Issue 联系维护者处理。
+
+## 许可
+
+本仓库中的原创代码、工具脚本、配置示例和不包含第三方游戏文本或资产的原创文档按 MIT 许可证授权。游戏名称、剧情、字幕、提取或派生的游戏文本/数据、截图、补丁数据、商标及其他游戏相关内容不在 MIT 授权范围内，相关权利归各自权利方所有。详见 [LICENSE.md](LICENSE.md)。
